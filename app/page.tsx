@@ -1,9 +1,10 @@
-import Footer from "@/components/common/footer";
-import Header from "@/components/common/header";
-import Banner from "@/components/home/banner";
-import CTA from "@/components/home/cta";
-import Pricing from "@/components/home/pricing";
-import WhyMerito from "@/components/home/why-merito";
+import Footer from "@/components/common/footer"
+import Header from "@/components/common/header"
+import Banner from "@/components/home/banner"
+import CTA from "@/components/home/cta"
+import Pricing from "@/components/home/pricing"
+import WhyMerito from "@/components/home/why-merito"
+import Team from "@/components/home/team"
 
 export default function Home() {
   return (
@@ -13,7 +14,8 @@ export default function Home() {
       <WhyMerito />
       <Pricing />
       <CTA />
+      <Team />
       <Footer />
     </main>
-  );
+  )
 }

@@ -1,8 +1,8 @@
-import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/nextjs";
-import Link from "next/link";
+import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/nextjs"
+import Link from "next/link"
 
 export default function Header() {
-  const isSignedIn = true;
+  const isSignedIn = true
   const navLinks = [
     {
       href: "#features",
@@ -12,8 +12,13 @@ export default function Header() {
       href: "#pricing",
       label: "Pricing",
     },
+    {
+      href: "#team",
+      label: "Team"
+    },
     ...(isSignedIn ? [{ href: "/dashboard", label: "Dashboard" }] : []),
-  ];
+  ]
+
   return (
     <header className="px-4 lg:px-6 h-14 flex items-center">
       <div className="w-full mx-auto flex items-center justify-between container px-4">
@@ -45,5 +50,5 @@ export default function Header() {
         </nav>
       </div>
     </header>
-  );
+  )
 }
